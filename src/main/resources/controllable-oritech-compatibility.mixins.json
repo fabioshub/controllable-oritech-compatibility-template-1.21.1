@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "nl.fabioshub.controllable_oritech_compatibility.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"KeyBindingMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
